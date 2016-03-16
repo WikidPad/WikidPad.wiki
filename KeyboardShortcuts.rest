@@ -29,7 +29,7 @@ Some discussion about the problems can be found here:
 * https://groups.yahoo.com/neo/groups/wikidPad/conversations/topics/8465 ctrl-alt anything under linux
 * https://groups.yahoo.com/neo/groups/wikidPad/conversations/topics/8686 Control-Alt-F stopped working on Linux- Python change?
 
-Some more is/will be included in issue #9.
+More details are/will be included here and in `issue #9 <https://github.com/WikidPad/WikidPad/issues/9>`_.
 
 
 Tips
