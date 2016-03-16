@@ -22,16 +22,35 @@
 
 This page lists the keyboard shortcuts defined in WikidPad.
 
-Additionally it documents some testing environments and the test results since there are a few shortcuts with problems (as of March 2016, with WikidPad 2.3beta13).
+Additionally it documents some testing environments and the test results since there are a few shortcuts with problems (as of March 2016, with WikidPad 2.3beta14).
 
 Some discussion about the problems can be found here:
 
 * https://groups.yahoo.com/neo/groups/wikidPad/conversations/topics/8465 ctrl-alt anything under linux
 * https://groups.yahoo.com/neo/groups/wikidPad/conversations/topics/8686 Control-Alt-F stopped working on Linux- Python change?
 
-Some more will be included in a (to be created) issue here: https://github.com/WikidPad/WikidPad/issues
+Some more is/will be included in issue #9.
 
 
+Tips
+----
+
+Several key combinations seemed to fail initially.
+
+Sometimes the reason is that there are collisions with keys used by other applications or the operating system itself.
+
+Example collisions:
+
+* On Windows
+
+  * Intel Graphics Card driver: Ctrl-Alt-Up/Ctrl-Alt-Down for screen orientation
+  * Lenovo Screen Reader: Ctrl-Alt-R
+
+* On Linux
+
+  * Cinnamon Desktop: Ctrl-Alt-Up/Ctrl-Alt-Down for Desktop/Windows overview
+  * KDE/Plasma Desktop: Ctrl-F4 for switching to desktop no.4
+    
 
 Legend
 ------
@@ -103,13 +122,12 @@ FoldAll
 **Wiki Page menu**
 --------------------------------------------------------------------------------------------------------------------------------------
 Save                               Ctrl-S                                       o.k.
-Rename                             Ctrl-Alt-R                                   | #1: --
-                                                                                | #3: On Lenovo: Screen Reader?!
+Rename                             Ctrl-Alt-R                                   #1: -nothing-
 Delete                             Ctrl-D                                       o.k.
 SetAsRoot                          Ctrl-Shift-Q                                 o.k.
 ResetRoot
 ActivateLink                       Ctrl-L                                       o.k.
-ActivateLinkNewTab                 Alt-Shift-L           Win: Ctrl-Alt-L        #3: On Lenovo: Help Menu?!
+ActivateLinkNewTab                 Alt-Shift-L           Win: Ctrl-Alt-L        o.k.
 ActivateLinkNewWindow
 AddVersion
 TogglePageReadOnly
@@ -134,8 +152,8 @@ ViewParents                        Ctrl-Up                                      
 ViewChildren                       Ctrl-Down                                    #1: scroll down/o.k.(focus)
 ViewParentless                     Ctrl-Shift-Up                                o.k.
 ViewHistory                        Ctrl-H                                       o.k.
-UpHistory                          Ctrl-Alt-Up                                  #2: Cinnamon Desk Ov/o.k.
-DownHistory                        Ctrl-Alt-Down                                #2: Cinnamon Win Ov/o.k.
+UpHistory                          Ctrl-Alt-Up                                  o.k.
+DownHistory                        Ctrl-Alt-Down                                o.k.
 AddBookmark                        Ctrl-Alt-B                                   #1: STX (ASCII 0x02)
 ViewBookmarks                      Ctrl-Shift-B                                 o.k.
 
@@ -154,7 +172,7 @@ ContinueSearch                     F3                                           
 BackwardSearch                     Shift-F3                                     o.k.
 FocusFastSearchField               Ctrl-Shift-F          Mac: Alt-Shift-S       o.k.
 SwitchFocus                        F6                                           o.k.
-CloseCurrentTab                    Ctrl-F4                                      #1: PLASMA desktop 4/o.k.
+CloseCurrentTab                    Ctrl-F4                                      o.k.
 GoNextTab                          Ctrl-Tab                                     o.k.
 GoPreviousTab                      Ctrl-Shift-Tab                               o.k.
 ClipboardCopyUrlToCurrentWikiword
