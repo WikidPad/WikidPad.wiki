@@ -24,10 +24,10 @@ This page lists the keyboard shortcuts defined in WikidPad.
 
 Additionally it documents some testing environments and the test results since there are a few shortcuts with problems (as of March 2016, with WikidPad 2.3beta14).
 
-Some discussion about the problems can be found here:
+Some discussion about the problems can be found in these Yahoo group messages:
 
-* https://groups.yahoo.com/neo/groups/wikidPad/conversations/topics/8465 ctrl-alt anything under linux
-* https://groups.yahoo.com/neo/groups/wikidPad/conversations/topics/8686 Control-Alt-F stopped working on Linux- Python change?
+* `ctrl-alt anything under linux <https://groups.yahoo.com/neo/groups/wikidPad/conversations/topics/8465>`_
+* `Control-Alt-F stopped working on Linux- Python change? <https://groups.yahoo.com/neo/groups/wikidPad/conversations/topics/8686>`_
 
 More details are/will be included here and in `issue #9 <https://github.com/WikidPad/WikidPad/issues/9>`_.
 
