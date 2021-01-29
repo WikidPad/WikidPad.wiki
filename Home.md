@@ -15,5 +15,6 @@ We are trying to find out what happened...
 
 In the meantime this GitHub repository here (and its Wiki) might help a bit for collecting infos.
 
+***
 
-New: [Installing WikidPad on Linux](Installing-WikidPad-on-Linux)
+New 2021-01-29: [Installing WikidPad on Linux](Installing-WikidPad-on-Linux)
