@@ -6,6 +6,8 @@ It's an attempt to have a community driven place for further maintenance and dev
 
 The official homepage (driven by Michael) is still http://wikidpad.sourceforge.net/.
 
+***
+
 **Please note:**
 
 Since about end of 2020 the site _Wiki of WikidPad_ at http://trac.wikidpad2.webfactional.com/ isn't reachable any more. 
@@ -13,6 +15,5 @@ We are trying to find out what happened...
 
 In the meantime this GitHub repository here (and its Wiki) might help a bit for collecting infos.
 
-***
 
-[Installing WikidPad on Linux](Installing-WikidPad-on-Linux)
+New here: [Installing WikidPad on Linux](Installing-WikidPad-on-Linux)
