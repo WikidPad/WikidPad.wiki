@@ -98,5 +98,5 @@ At least [#60 - Screen refresh/repainting problem](https://github.com/WikidPad/W
 # Installing on Fedora Linux
 
 WikidPad 2.2 and 2.3 are running fine on Fedora up to F31. At least on F33 I'm not yet able to make it work. 
-Missing Python2, missing wxPython-3. When there are more infos or a solution I'll post it here.
+Missing Python2, missing wxPython-3 and other problems. When there are more infos or a solution I'll post it here.
 
