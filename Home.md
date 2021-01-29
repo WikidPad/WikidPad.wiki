@@ -15,4 +15,4 @@ In the meantime this GitHub repository here (and its Wiki) might help a bit for 
 
 ***
 
-Installing WikidPad on Linux
+[Installing WikidPad on Linux](Installing-WikidPad-on-Linux)
