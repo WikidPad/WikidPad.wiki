@@ -92,7 +92,7 @@ How to do this depends on your desktop environment. Just point the starter icon 
 
 ## Known issues
 
-At least #60 applies for WikidPad on Linux Mint. A workaround is posted in #60.
+At least [#60 - Screen refresh/repainting problem](https://github.com/WikidPad/WikidPad/issues/60)  applies for WikidPad on Linux Mint. A workaround is posted in [#60](https://github.com/WikidPad/WikidPad/issues/60).
 
 
 # Installing on Fedora Linux
