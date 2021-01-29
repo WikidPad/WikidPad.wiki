@@ -6,7 +6,7 @@ _Linux Mint 20_ still has Python 2 on board. So it's easy to get WikidPad runnin
 
 ## Download WikidPad
 
-WikidPad 2.3 source code from: http://wikidpad.sourceforge.net/
+_WikidPad 2.3rc02 source code_ from: http://wikidpad.sourceforge.net/
 
 Direct link: [wikidPad 2.3rc02 source code](https://github.com/WikidPad/WikidPad/archive/WikidPad-2-3-rc02.zip)
 
@@ -30,12 +30,14 @@ for example into your _Downloads_ directory.
 
 That might give an error:
 
-`Traceback (most recent call last):`
-  `File "WikidPad.py", line 1, in <module>`
-    `import WikidPadStarter`
-  `File "/home/dozent/sw/WikidPad-WikidPad-2-3-rc02/WikidPadStarter.py", line 101, in <module>`
-    `import wx`
-`ImportError: No module named wx`
+```
+Traceback (most recent call last):
+   File "WikidPad.py", line 1, in <module>
+    import WikidPadStarter
+  File "/home/dozent/sw/WikidPad-WikidPad-2-3-rc02/WikidPadStarter.py", line 101, in <module>
+    import wx
+ImportError: No module named wx
+```
 
 That means: There is some Python modules missing on the system.
 
@@ -43,16 +45,17 @@ That means: There is some Python modules missing on the system.
 
 `apt list "py*wx*"`
 
-  `python-wxgtk-media3.0/focal 3.0.2.0+dfsg-8build1 amd64`
-  `python-wxgtk-webview3.0/focal 3.0.2.0+dfsg-8build1 amd64`
-  `python-wxgtk3.0-dev/focal,focal 3.0.2.0+dfsg-8build1 all`
-  `python-wxgtk3.0/focal 3.0.2.0+dfsg-8build1 amd64`
-  `python-wxtools/focal,focal 3.0.2.0+dfsg-8build1 all`
-  `python-wxversion/focal,focal 3.0.2.0+dfsg-8build1 all`
-  `python3-wxgtk-media4.0/focal 4.0.7+dfsg-2build1 amd64`
-  `python3-wxgtk-webview4.0/focal 4.0.7+dfsg-2build1 amd64`
-  `python3-wxgtk4.0/focal 4.0.7+dfsg-2build1 amd64`
-
+```
+python-wxgtk-media3.0/focal 3.0.2.0+dfsg-8build1 amd64
+python-wxgtk-webview3.0/focal 3.0.2.0+dfsg-8build1 amd64
+python-wxgtk3.0-dev/focal,focal 3.0.2.0+dfsg-8build1 all
+python-wxgtk3.0/focal 3.0.2.0+dfsg-8build1 amd64
+python-wxtools/focal,focal 3.0.2.0+dfsg-8build1 all
+python-wxversion/focal,focal 3.0.2.0+dfsg-8build1 all
+python3-wxgtk-media4.0/focal 4.0.7+dfsg-2build1 amd64
+python3-wxgtk-webview4.0/focal 4.0.7+dfsg-2build1 amd64
+python3-wxgtk4.0/focal 4.0.7+dfsg-2build1 amd64
+```
 ## Install the missing software
 
 `sudo apt install python-wxgtk3.0`
@@ -69,11 +72,11 @@ That means: There is some Python modules missing on the system.
 
 `nano ~/bin/WikidPad`
 
-   ```
-   #!/usr/bin/env bash
-   cd ~/sw/WikidPad-WikidPad-2-3-rc02
-   python2 WikidPad.py
-   ```
+```
+#!/usr/bin/env bash
+cd ~/sw/WikidPad-WikidPad-2-3-rc02
+python2 WikidPad.py
+```
 
 `chmod u+x ~/bin/WikidPad`
 
