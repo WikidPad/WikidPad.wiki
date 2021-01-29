@@ -16,19 +16,19 @@ for example into your _Downloads_ directory.
 
 `mkdir -p ~/sw`
 
-`cd ~/sw`
-
 ## Unzip the source code there
+
+`cd ~/sw`
 
 `unzip ~/Downloads/WikidPad-WikidPad-2-3-rc02.zip`
 
 ## Start WikidPad (first try)
 
-`cd WikidPad-WikidPad-2-3-rc02`
+`cd ~/sw/WikidPad-WikidPad-2-3-rc02`
 
 `python2 WikidPad.py`
 
-That might give an error:
+That probably gives an error:
 
 ```
 Traceback (most recent call last):
@@ -41,7 +41,7 @@ ImportError: No module named wx
 
 That means: There is some Python modules missing on the system.
 
-## Find out possible installation packages
+## Find out possible installation candidates
 
 `apt list "py*wx*"`
 
@@ -56,9 +56,11 @@ python3-wxgtk-media4.0/focal 4.0.7+dfsg-2build1 amd64
 python3-wxgtk-webview4.0/focal 4.0.7+dfsg-2build1 amd64
 python3-wxgtk4.0/focal 4.0.7+dfsg-2build1 amd64
 ```
+
 ## Install the missing software
 
 `sudo apt install python-wxgtk3.0`
+
 
 ## Start WikidPad (second try)
 
