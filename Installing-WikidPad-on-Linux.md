@@ -1,12 +1,10 @@
-# Installing WikidPad on Linux
-
 **Note**: WikidPad up to version 2.3 is coded in Python2. But Python2 is deprecated since 2020. So it is increasingly difficult to install WikidPad on newer systems, especially if they no longer ship Python2 in parallel to the current Python3. We are trying to find a solution for this. The new WikidPad 2.4 (still in alpha stage) is one of them.
 
-## Installing on Linux Mint 20
+# Installing on Linux Mint 20
 
 _Linux Mint 20_ still has Python 2 on board. So it's easy to get WikidPad running here.
 
-### Download WikidPad
+## Download WikidPad
 
 WikidPad 2.3 source code from: http://wikidpad.sourceforge.net/
 
@@ -14,17 +12,17 @@ Direct link: [wikidPad 2.3rc02 source code](https://github.com/WikidPad/WikidPad
 
 for example into your _Downloads_ directory.
 
-### Create a directory for software on your system, e.g. _sw_
+## Create a directory for software on your system, e.g. _sw_
 
 `mkdir sw`
 
 `cd sw`
 
-### Unzip the source code 
+## Unzip the source code 
 
 `unzip ~/Downloads/WikidPad-WikidPad-2-3-rc02.zip`
 
-### Start WikidPad (first try)
+## Start WikidPad (first try)
 
 `cd WikidPad-WikidPad-2-3-rc02`
 
@@ -41,7 +39,7 @@ That might give an error:
 
 That means: There is some Python modules missing on the system.
 
-### Find out possible installation packages
+## Find out possible installation packages
 
 `apt list "py*wx*"`
 
@@ -55,29 +53,31 @@ That means: There is some Python modules missing on the system.
   `python3-wxgtk-webview4.0/focal 4.0.7+dfsg-2build1 amd64`
   `python3-wxgtk4.0/focal 4.0.7+dfsg-2build1 amd64`
 
-### Install the missing software
+## Install the missing software
 
-sudo apt install python-wxgtk3.0
+`sudo apt install python-wxgtk3.0`
 
-### Start WikidPad (second try)
+## Start WikidPad (second try)
 
 `python2 WikidPad.py`
 
 **Success!**
 
-### Create a starter script for WikidPad
+## Create a starter script for WikidPad
 
 `mkdir -p ~/bin`
 
 `nano ~/bin/WikidPad`
 
-  `#!/usr/bin/env bash`
-  `cd ~/sw/WikidPad-WikidPad-2-3-rc02`
-  `python2 WikidPad.py`
+   ```
+   #!/usr/bin/env bash
+   cd ~/sw/WikidPad-WikidPad-2-3-rc02
+   python2 WikidPad.py
+   ```
 
 `chmod u+x ~/bin/WikidPad`
 
-### Create a desktop starter
+## Create a desktop starter
 
 For convenience you might want to have an icon on your desktop for starting WikidPad.
 
