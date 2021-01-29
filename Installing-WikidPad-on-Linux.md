@@ -1,8 +1,10 @@
-**Note**: WikidPad up to version 2.3 is coded in Python2. But Python2 is deprecated since 2020. So it is increasingly difficult to install WikidPad on newer systems, especially if they no longer ship Python2 in parallel to the current Python3. We are trying to find a solution for this. The new WikidPad 2.4 (still in alpha stage) is one of them.
+**Note**: WikidPad up to version 2.3 is coded in Python2. But Python2 is deprecated since 2020. 
+So it is increasingly difficult to get WikidPad running on newer systems, especially if they no longer ship Python2 in parallel to the current Python3. 
+We are trying to find a solution for this. The new WikidPad 2.4 (still in alpha stage) is one of them.
 
 # Installing on Linux Mint 20
 
-_Linux Mint 20_ still has Python 2 on board. So it's easy to get WikidPad running here.
+_Linux Mint 20_ still has Python 2 on board. So it's easy to get WikidPad running here. I recommend version 2.3 for now.
 
 ## Download WikidPad
 
@@ -87,3 +89,14 @@ python2 WikidPad.py
 For convenience you might want to have an icon on your desktop for starting WikidPad.
 
 How to do this depends on your desktop environment. Just point the starter icon to the above created script.
+
+## Known issues
+
+At least #60 applies for WikidPad on Linux Mint. A workaround is posted in #60.
+
+
+# Installing on Fedora Linux
+
+WikidPad 2.2 and 2.3 are running fine on Fedora up to F31. At least on F33 I'm not yet able to make it work. 
+Missing Python2, missing wxPython-3. When there are more infos or a solution I'll post it here.
+
