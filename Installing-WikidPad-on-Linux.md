@@ -14,11 +14,11 @@ for example into your _Downloads_ directory.
 
 ## Create a directory for software on your system, e.g. _sw_
 
-`mkdir sw`
+`mkdir -p ~/sw`
 
-`cd sw`
+`cd ~/sw`
 
-## Unzip the source code 
+## Unzip the source code there
 
 `unzip ~/Downloads/WikidPad-WikidPad-2-3-rc02.zip`
 
